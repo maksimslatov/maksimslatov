@@ -1,4 +1,4 @@
-# Hi, I'm Ali.
+# Hi, I'm Ali (aka maksimslatov).
 
 **Software developer building local-first tools, audio systems, computer vision and AI experiments.**
 
