@@ -1,4 +1,4 @@
-# Hi, I'm Maksim
+# Hi, I'm Ali.
 
 **Software developer building local-first tools, audio systems, computer vision and AI experiments.**
 
